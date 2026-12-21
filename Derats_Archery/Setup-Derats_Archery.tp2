@@ -12,7 +12,7 @@ ALWAYS
 		ACTION_DEFINE_ARRAY px_noconvert BEGIN END
 			LAF HANDLE_CHARSETS
 			INT_VAR
-			infer_charset = 1
+			infer_charsets = 1
 			STR_VAR
 			tra_path = EVAL ~%MOD_FOLDER%/Language~
 			noconvert_array = px_noconvert
